@@ -1,0 +1,7 @@
+<suite name="API Suite">
+    <test name="Regression Tests">
+        <classes>
+            <class name="tests.GitHubApiTests"/>
+        </classes>
+    </test>
+</suite>
